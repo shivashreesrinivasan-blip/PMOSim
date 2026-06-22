@@ -1,0 +1,16 @@
+PMOSim Development Log
+
+Phase 1
+Model design
+
+Phase 2
+Simulation engine + experiments
+
+Phase 3
+Validation + discussion
+
+Phase 4
+README + references + abstract
+
+Phase 5
+GitHub publication
