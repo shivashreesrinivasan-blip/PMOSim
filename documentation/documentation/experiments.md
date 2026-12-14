@@ -259,7 +259,7 @@ This result demonstrates the influence of intervention timing on the model traje
 
 It should not be interpreted as evidence that earlier clinical treatment necessarily produces a particular microbiome outcome in patients.
 
-## 9. Experiment 7 — Long-Term Control Simulation
+## 9. Experiment 8 — Long-Term Simulation Under Fixed Input Conditions
 
 ### Objective
 
@@ -289,7 +289,7 @@ Extending the simulation duration did not increase the final value beyond this b
 
 This experiment demonstrates saturation under the selected control condition. It does not independently demonstrate recovery from a preceding severe dysbiotic state.
 
-## 10. Experiment 7b — Delayed Recovery Analysis
+## 10. Experiment 9 — Delayed Recovery Analysis
 
 ### Objective
 
@@ -323,7 +323,7 @@ This indicates that the delayed-recovery experiment produces a time-dependent in
 
 It does not establish irreversible or reversible clinical dysbiosis.
 
-## 11. Qualitative Biological Expectation Assessment
+## 11. Qualitative Assessment of Biological Plausibility
 
 PMOSim v1.0 includes an internal comparison between selected model outputs and qualitative biological expectations.
 
@@ -336,8 +336,7 @@ The notebook evaluates the following relationships:
 | Increased Lactobacillus → reduced vaginal pH | Supported | Matches the acidic ecosystem relationship represented in the model |
 | Delayed recovery | Partially supported | Requires future longitudinal validation |
 
-The notebook also includes an internal validation table in which selected model trends are labelled as observed and biologically plausible.
-
+The notebook includes an internal assessment table in which selected simulated trends are classified according to their qualitative agreement with biological expectations. These classifications are interpretive checks and do not constitute empirical validation.
 ### Important qualification
 
 These assessments represent qualitative consistency checks.
