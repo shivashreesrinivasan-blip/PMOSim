@@ -180,4 +180,97 @@ Two such variables are included in the model state:
 
 These variables indicate possible directions for future development.
 
-However, v1.0 does not implement dynamic inflammatory signalling, epithelial barrier regulation, or feedback from
+However, v1.0 does not implement dynamic inflammatory signalling, epithelial barrier regulation, or feedback from these components into microbial or endocrine states.
+They must therefore be distinguished from the active simulation variables.
+
+9. Intervention and Recovery Framework
+
+PMOSim v1.0 includes computational experiments designed to explore changes in simulated microbial states under different input conditions.
+
+These experiments include:
+
+Insulin resistance sensitivity analysis
+
+Estrogen rescue analysis
+
+Combined estrogen and insulin resistance intervention landscape
+
+Microbiome recovery following intervention
+
+Treatment timing analysis
+
+Long-term simulation analysis
+
+The experiments explore how changes in selected inputs and intervention timing affect the simulated ecosystem state.
+
+The intervention experiments are computational scenarios. They do not represent experimentally tested treatments or clinical therapeutic recommendations.
+
+The standard simulation and certain intervention experiments use different update procedures. This distinction should be considered when comparing their numerical trajectories.
+
+10. Architectural Scope of v1.0
+
+The implemented architecture is intentionally simplified.
+
+The following components are included in v1.0:
+
+Fixed estrogen, androgen, and insulin resistance inputs
+
+Dynamic glycogen state
+
+Dynamic Lactobacillus state
+
+Dynamic Gardnerella state
+
+Dynamic vaginal pH state
+
+Sensitivity and intervention experiments
+
+The following components remain outside the implemented scope:
+
+Dynamic endocrine feedback
+
+Detailed ovarian physiology
+
+Explicit inflammatory signalling
+
+Dynamic epithelial barrier function
+
+Expanded microbial community modelling
+
+Patient-specific physiological parameterisation
+
+Empirically calibrated biological kinetics
+
+The conceptual framework may extend beyond these components, but the v1.0 implementation is restricted to the variables and interactions described above.
+
+11. Future Architectural Development
+
+Future versions of PMOSim may expand the architecture through:
+
+Integration of inflammatory signalling pathways.
+
+Explicit epithelial barrier dynamics.
+
+Expanded vaginal microbial community representation.
+
+Dynamic endocrine and metabolic feedback.
+
+Integration of empirical microbiome datasets.
+
+Parameter calibration and sensitivity evaluation.
+
+Stochastic and patient-specific simulation approaches.
+
+These developments are proposed extensions and are not features of PMOSim v1.0.
+
+12. Conclusion
+
+PMOSim v1.0 provides an exploratory computational architecture linking endocrine and metabolic inputs with glycogen availability, selected vaginal microbial variables, and vaginal pH dynamics.
+
+By representing these interactions through a simplified deterministic system, the framework provides a basis for investigating qualitative ecosystem responses under different simulated conditions.
+
+The current architecture establishes the computational foundation for subsequent model refinement, biological expansion, and empirical evaluation.
+
+Project: PMOSim v1.0
+Author: Shivashree Srinivasan
+Repository: https://github.com/shivashreesrinivasan-blip/PMOSim
