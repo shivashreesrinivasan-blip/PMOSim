@@ -1,4 +1,5 @@
 # PMOSim
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25205852.svg)](https://doi.org/10.5281/zenodo.25205852)
 
 ### An Exploratory Computational Framework for Endocrine–Microbiome Dynamics in PCOS
 
