@@ -178,12 +178,12 @@ Two such variables are included in the model state:
 | INF | Inflammation | Reserved; not dynamically updated |
 | B | Barrier function | Reserved; not dynamically updated |
 
-These variables indicate possible directions for future development.
+INF and B are retained as initialized or stored variables in the model state, but are not dynamically updated in PMOSim v1.0. They do not contribute feedback to the active simulation dynamics. These variables indicate possible directions for future development.
 
 However, v1.0 does not implement dynamic inflammatory signalling, epithelial barrier regulation, or feedback from these components into microbial or endocrine states.
 They must therefore be distinguished from the active simulation variables.
 
-9. Intervention and Recovery Framework
+## 9. Intervention and Recovery Framework
 
 PMOSim v1.0 includes computational experiments designed to explore changes in simulated microbial states under different input conditions.
 
@@ -207,7 +207,7 @@ The intervention experiments are computational scenarios. They do not represent 
 
 The standard simulation and certain intervention experiments use different update procedures. This distinction should be considered when comparing their numerical trajectories.
 
-10. Architectural Scope of v1.0
+## 10. Architectural Scope of v1.0
 
 The implemented architecture is intentionally simplified.
 
@@ -243,7 +243,7 @@ Empirically calibrated biological kinetics
 
 The conceptual framework may extend beyond these components, but the v1.0 implementation is restricted to the variables and interactions described above.
 
-11. Future Architectural Development
+## 11. Future Architectural Development
 
 Future versions of PMOSim may expand the architecture through:
 
@@ -263,7 +263,7 @@ Stochastic and patient-specific simulation approaches.
 
 These developments are proposed extensions and are not features of PMOSim v1.0.
 
-12. Conclusion
+## 12. Conclusion
 
 PMOSim v1.0 provides an exploratory computational architecture linking endocrine and metabolic inputs with glycogen availability, selected vaginal microbial variables, and vaginal pH dynamics.
 
